@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file:">
+<title>Arjeet’s World 7.0 • Quick tour</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;font:16px/1.45 "Segoe UI",system-ui,sans-serif;color:#fcfaff;background:#101021}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 78% 8%,#59395670,transparent 62%),radial-gradient(ellipse at 8% 88%,#20376450,transparent 48%)}
+main{max-width:1350px;margin:auto;padding:clamp(16px,3.2vw,42px)}
+header,footer,.bar,.toolbar,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.toolbar{justify-content:space-between}
+header{margin-bottom:24px}
+h1{font-size:24px;margin:0;font-weight:600;letter-spacing:-.5px}
+small{color:#c9c7e0;font-size:14px}
+a{color:#ecdbff;text-underline-offset:4px}
+a:hover{color:white}
+button{font:inherit;font-size:14px;font-weight:500;color:#dddcec;background:#ffffff09;border:1px solid #ffffff1a;border-radius:24px;padding:8px 14px;cursor:pointer}
+button:hover{background:#ffffff17;color:white}
+button[aria-selected="true"]{background:#ffe5cf;border-color:#fff3e0;color:#241525}
+:focus-visible{outline:3px solid #a1e2ff;outline-offset:4px}
+nav{gap:7px;margin:0 0 24px}
+figure{margin:0;display:grid;grid-template-columns:minmax(0,1fr) 272px;align-items:center;gap:clamp(20px,3vw,40px)}
+figure>a{border-radius:15px;box-shadow:0 18px 60px #02020d55;display:block}
+img{border-radius:inherit;width:100%;height:auto;display:block;outline:1px solid #ffffff36}
+h2{font-size:clamp(25px,2.4vw,36px);font-weight:600;line-height:1.12;letter-spacing:-.8px;margin:14px 0 18px}
+p{font-size:16px;line-height:1.58;color:#dfddee;margin:0 0 20px}
+kbd{font:600 14px "Segoe UI",sans-serif;border:1px solid #fff2;border-radius:8px;background:#ffffff0d;color:#fff0e1;display:inline-block;padding:8px 12px}
+#page{color:#ffdbbc;font-variant-numeric:tabular-nums;letter-spacing:.13em;font-size:14px;font-weight:600}
+.toolbar{margin-top:22px;gap:12px;justify-content:start}
+footer{border-top:1px solid #ffffff20;margin-top:28px;padding-top:18px;color:#d3d2e4;font-size:14px}
+footer strong{color:white}
+@media(max-width:930px){figure{grid-template-columns:minmax(0,1fr)}nav{gap:6px;margin-bottom:16px}button{padding:7px 12px}header{margin-bottom:14px}footer{align-items:start}p{max-width:68ch}h2{margin:8px 0 10px}.toolbar{display:inline-flex;margin:0 0 0 12px}}
+@media(max-width:560px){.toolbar{display:flex;margin:16px 0 0}main{padding:16px}h1{font-size:20px}button{font-size:13px}header{gap:5px}}
+</style></head><body>
+<main><header><div class="bar"><h1>Arjeet’s World 7.0</h1><small>Quick tour</small></div><div class="bar"><a href="Guide.txt">Guide &amp; recovery</a> <a href="Checks.txt">Test report</a></div></header>
+<nav role="tablist" aria-label="Desktop features"><button role="tab" id="tab0" aria-controls="feature" aria-selected="true" tabindex="0">Living Time</button>
+<button role="tab" id="tab1" aria-controls="feature" aria-selected="false" tabindex="-1">Welcome back</button>
+<button role="tab" id="tab2" aria-controls="feature" aria-selected="false" tabindex="-1">History controls</button>
+<button role="tab" id="tab3" aria-controls="feature" aria-selected="false" tabindex="-1">Desktop</button>
+<button role="tab" id="tab4" aria-controls="feature" aria-selected="false" tabindex="-1">Floating bar</button>
+<button role="tab" id="tab5" aria-controls="feature" aria-selected="false" tabindex="-1">Modes &amp; Spaces</button>
+<button role="tab" id="tab6" aria-controls="feature" aria-selected="false" tabindex="-1">Control Centre</button>
+<button role="tab" id="tab7" aria-controls="feature" aria-selected="false" tabindex="-1">Edit tiles</button>
+<button role="tab" id="tab8" aria-controls="feature" aria-selected="false" tabindex="-1">Bar controls</button>
+<button role="tab" id="tab9" aria-controls="feature" aria-selected="false" tabindex="-1">Downloads</button>
+<button role="tab" id="tab10" aria-controls="feature" aria-selected="false" tabindex="-1">Studio</button>
+<button role="tab" id="tab11" aria-controls="feature" aria-selected="false" tabindex="-1">Light theme</button></nav>
+<figure id="feature" role="tabpanel" aria-labelledby="tab0"><a href="Previews/LivingTime.png" target="_blank" rel="noopener" title="View full size"><img src="Previews/LivingTime.png" width="1360" height="768" alt="A saved three-window layout above a timeline with gold markers at sunset."></a>
+<figcaption><div aria-live="polite" aria-atomic="true"><span id="page">01 / 12</span><h2>Look back through your day</h2><p>Drag the rail, or use the arrow keys to choose a saved moment. Check its time and windows before you press Resume. Press Esc to return without moving any apps.</p><kbd>Drag the clock</kbd></div>
+<div class="toolbar"><button id="prev" aria-label="Previous preview">← Back</button><button id="next" aria-label="Next preview">Next →</button></div></figcaption></figure>
+<footer><span>Press <strong>Ctrl + Alt + Q</strong> to exit the desktop and restore the Windows taskbar.</span><small>Sample settings · Click a preview for full size</small></footer>
+</main><script>
+const pages=[["LivingTime", "Living Time", "Look back through your day", "Drag the clock", "Drag the rail, or use the arrow keys to choose a saved moment. Check its time and windows before you press Resume. Press Esc to return without moving any apps.", "A saved three-window layout above a timeline with gold markers at sunset."], ["Welcome", "Welcome back", "Continue where you left off", "Click the welcome link", "The link below the clock opens your previous workspace after sign-in or an extended break. Your first moments appear as you work in apps.", "A welcome link below the clock on the mountain wallpaper."], ["TimeSettings", "History controls", "Choose what to remember", "Studio → Living Time", "Pause history, erase it, or exclude apps. Browser addresses are optional and start off. Privacy mode hides your moments and stops capture.", "Living Time preferences with recording controls."], ["Desktop", "Desktop", "Return to your desktop", "Ctrl + Alt + ↓", "Press Ctrl + Alt + Down for Home or Ctrl + Alt + Up for Overview. Move to the very last row of pixels to reveal the dock in apps. Double-click the wallpaper to hide the widgets.", "Afterglow desktop with a gradient clock, calendar, sound and system widgets, and a centred dock."], ["Floating-Bar", "Floating bar", "Open the bar without clicking", "Ctrl + Alt + I", "Pause at the very top centre of the screen. Move into the open panel, then pin it if you want it to stay. Auto-hide tucks the pill away over maximized windows. Escape closes an open panel.", "Expanded floating bar with media, weather, reminders, Focus and a quick note."], ["Modes", "Modes & Spaces", "Arrange a study session", "Ctrl + Alt + J", "Study opens notes beside a browser and starts 25 minutes of Focus. Under Saved layouts, choose the open windows to remember. Cinema hides the bars. Privacy hides personal details inside Arjeet’s World only.", "The Modes & Spaces panel showing Study, Cinema, Privacy and three named window layouts."], ["Control-Centre", "Control Centre", "Change sound and display settings", "Sliders icon", "Click the sliders in the upper-right corner. Adjust the volume, pick an audio output or use a shortcut to Windows settings. Available controls depend on the laptop and the connected display.", "Dark Control Centre with coloured icons, audio and display sliders, and playback controls."], ["Editor", "Edit tiles", "Put frequent controls first", "Studio → Control Centre", "Reorder tiles with the arrows, hide controls you rarely use and set the whole panel to Compact or Large. The first six visible controls sit above the sliders. Reset layout restores the default arrangement.", "Control Centre editor with switches and arrows to reorder each icon tile."], ["Bar-Controls", "Bar controls", "Adjust a setting from the pill", "Ctrl + 6 in the open bar", "With the bar focused, Ctrl + 1 through Ctrl + 8 jump between tabs. Use the sixth tab for controls. The shortcut to Control Centre opens the larger panel.", "The Controls tab inside the expanded floating bar."], ["Catch", "Downloads", "Keep a new file handy", "Ctrl + 8 in the open bar", "A completed download can stay in Activity for three minutes. Use Peek or Space to preview it, drag it into an app, or choose + Shelf to keep a shortcut to the original file.", "The Activity tab with a temporary download card and buttons for preview and the Shelf."], ["Studio", "Studio", "Set your colours and motion", "Ctrl + Alt + W", "Choose World 7.0 for the three collections and optional time-of-day tint. Try Clock & date for custom typography. Performance has Eco, pause on battery and motion controls.", "Studio showing the Blue hour, Orchard and Afterglow collections and playback options."], ["Control-Centre-Light", "Light theme", "Try the light controls", "Studio → Appearance", "The same icons and actions work in both light and dark panels. If your monitor cannot change brightness through Windows, the control opens display settings instead.", "The light version of Control Centre."]], prefix="Previews/"
+const find=selector=>document.querySelector(selector), tabs=[...document.querySelectorAll('nav button')]
+let current=0
+function select(index,focus){
+ current=(index+pages.length)%pages.length
+ const [file,name,title,key,text,description]=pages[current]
+ tabs.forEach((tab,i)=>{tab.setAttribute('aria-selected',String(i===current));tab.tabIndex=i===current?0:-1})
+ find('figure').setAttribute('aria-labelledby',tabs[current].id)
+ find('figure a').href=find('img').src=prefix+file+'.png'
+ find('img').alt=description
+ find('#page').textContent=String(current+1).padStart(2,'0')+' / 12'
+ find('h2').textContent=title
+ find('p').textContent=text
+ find('kbd').textContent=key
+ if(focus)tabs[current].focus()
+}
+tabs.forEach((tab,i)=>{tab.onclick=()=>select(i,false)})
+find('#prev').onclick=()=>select(current-1,false)
+find('#next').onclick=()=>select(current+1,false)
+find('nav').onkeydown=e=>{
+ const map={ArrowRight:current+1,ArrowLeft:current-1,Home:0,End:tabs.length-1}
+ if(e.key in map){e.preventDefault();select(map[e.key],true)}
+}
+</script></body></html>

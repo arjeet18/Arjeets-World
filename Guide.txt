@@ -1,0 +1,159 @@
+Arjeet's World 7.0
+Windows 11 x64  /  Desktop guide
+
+Open Tour.html from the extracted folder for the illustrated quick tour.
+The previews show example layouts. Keep the Previews folder beside the tour.
+
+Start here
+Extract all files to a folder you intend to keep. Run ArjeetsWorld.exe
+as your normal user. This unsigned app overlays the primary display and
+temporarily auto-hides the Windows taskbar. Windows and Explorer still run.
+Use Ctrl + Alt + Q to quit and bring the Windows taskbar back.
+To launch at sign-in, open Studio with Ctrl + Alt + W and use Restore >
+Open Arjeet's World at sign-in. The shortcut points to this copy.
+The welcome panel in this release uses the project's original name, Arjeet.
+
+Living Time
+Click the clock or the small link under it on Home. Drag sideways from the
+clock to rewind the light, then release. Use the rail, the left and right
+arrow keys, or the wheel. Gold dots mark saved workspaces. The large clock
+shows the light preview. The label below the rail gives the saved time.
+Choose Resume or press Enter to place available windows. Esc cancels.
+Shift-drag the clock or drag the date to reposition it.
+
+The first run starts with a full day of lighting to explore. Use a supported
+app for a few seconds to begin building local history. Welcome back links
+to your previous session on startup or after about 30 minutes away.
+Lighting blends between six times throughout the day. It reuses the
+existing wallpaper and motion settings. Windows system time stays the same.
+
+The desktop checks active work every 12 seconds in Eco or 6 seconds otherwise.
+Nearby changes are combined. It remembers up to eight windows per moment
+on the primary screen and keeps up to 96 moments over seven days. Its data
+includes app names and paths, window identifiers and layout, and local File
+Explorer paths where available. The protected file is stored at
+%LOCALAPPDATA%\ArjeetsWorld\LivingTime.dat using Windows account protection.
+Living Time takes no screenshots and uploads no history.
+
+In Studio > Living Time you can pause, exclude apps, clear history or turn
+off folder paths. Modes > Privacy stops recording and hides the timeline.
+Browser addresses are off by default. If enabled, supported browsers with
+a readable toolbar may supply the current HTTPS address. Some private modes
+cannot be identified reliably. Use Privacy or exclude sensitive apps.
+URLs with query strings or fragments are skipped. Turning off links or
+folder paths removes those details from past entries too.
+
+Resume tries to match running windows before opening supported installed
+programs, packaged apps and available local folders. An address may open
+in a fresh tab. Multiple windows of one app can be ambiguous. Apps may
+ignore placement requests. Other apps stay open. Unsaved documents,
+individual tab sessions, input state and playback positions are not saved.
+
+Keyboard and touchpad
+  Ctrl + Alt + J       Modes & Spaces
+  Ctrl + Alt + I       Floating bar
+  Ctrl + Alt + Space   Find apps, files and windows, or calculate
+  Ctrl + Alt + W       Studio
+  Ctrl + Alt + Up      Overview, also Ctrl + Alt + M
+  Ctrl + Alt + Down    Return home and leave Cinema
+  Ctrl + Alt + Q       Exit for this session and restore the taskbar
+For optional three-finger gestures, assign the Up and Down shortcuts above
+in Windows Settings > Bluetooth & devices > Touchpad > Advanced gestures.
+
+Make it yours
+Open Studio > World 7.0 to try Blue hour, Orchard or Afterglow. The collections
+combine a scene, glass and typography. You can tint glass to match the scene,
+choose classic Daylight if Living Time lighting is off, use a quieter Focus layout,
+show playback levels and animate windows back from the dock.
+Studio > Clock & date has six presets and controls for the fonts, opacity,
+spacing, size, colors and weight. Shift-drag the clock or drag the date to move it.
+Shift-drag the widget group to move it. Double-click the wallpaper to hide or
+restore widgets. Assign corner actions under Gestures & corners.
+
+Studio > Performance has Eco, battery and motion settings. Eco reduces
+background activity and icon effects. Reduce motion is independent.
+The app uses Windows window events and a slower backup scan for the dock.
+Motion and available controls depend on Windows, drivers and the active app.
+
+Dock
+The dock stays visible on Home. In apps, move the pointer to the very last
+row of pixels at the bottom of the primary screen, then move up to an icon.
+Leaving the dock hides it again. Studio > Dock controls auto-hide.
+
+Floating bar
+The top menu and floating bar stay visible on Home. In apps, move the pointer
+to the very top of the screen to reveal them. Move away to hide them again.
+Maximized apps keep their full height while the controls are on screen.
+To leave them visible in apps, open Studio > Performance and switch off
+Auto-hide the top bar in apps. Cinema still hides both controls.
+Hover over the top-center pill, then move down into the panel. You can also
+click or press Ctrl + Alt + I. Pin the panel to keep it open. Escape closes it.
+After closing manually, leave the pill and return to trigger hover again.
+Change the position, scale and delays in Studio > Floating bar.
+With the panel focused, Ctrl + 1 through Ctrl + 8 switch among Home, Music,
+Calendar, Shelf, Clipboard, Controls, Apps and Activity. Full-screen apps
+can temporarily hide the desktop overlays.
+
+Compatible media sessions provide playback controls and album art. The live
+meter follows the Windows output level during supported playback. It uses no
+microphone. Lyrics need a local timed file. Clipboard history is opt-in.
+Weather uses Open-Meteo when a city is configured. The scenes run locally.
+Studio > World 7.0 > Import calendar reads a local .ics file up to 2 MiB.
+Simple events refresh periodically. Recurring series are not expanded. UTC
+times convert to local time and other times are read as local. Local reminders
+take precedence. Clear disconnects the calendar without deleting the file.
+When a download finishes in the monitored folder, check Activity. The file
+card lasts about three minutes. Drag the file out, use Peek or Space for a
+preview, or use + Shelf to keep a shortcut. The Shelf stores file paths.
+
+Modes & Spaces
+Study brings an available supported browser alongside notes, hides extra
+widgets and starts a 25-minute timer. It tries Edge if no browser is available.
+End Study saves the note and tries to restore the original browser position.
+Cinema hides the desktop bars and widgets. Ctrl + Alt + Down brings them back.
+Privacy hides sensitive content in this desktop, including notes and album
+art. Other apps, Windows notifications and system clipboard history have
+their own privacy settings. Check them separately before sharing a screen.
+For a layout, open the windows you want, leave them unminimized, choose
+Study, Create or Chill under Spaces, select the windows and save. Restore
+repositions matching open windows in the available primary display area.
+Closed windows and ambiguous matches are skipped. Study mode and the saved
+layout called Study are separate controls.
+
+Control Centre and files
+Use the sliders icon in the upper bar, then Edit, or Studio > Control Centre.
+Use the arrows to reorder icon tiles, switches to hide individual tiles,
+Size to choose Compact or Large for the whole set, or Reset layout.
+Audio output uses the Windows picker where available. Several controls open
+Windows settings or quick settings. Monitor support determines whether a
+brightness slider is available. Volume changes affect the real sound output.
+Hover over a dock app to preview it. Right-click for options. Use Overview
+to tile windows or use Solo. Glass Files supports Ctrl + T, Ctrl + Tab and
+Ctrl + W for folders, a star for favorites and Space outside the search box
+for Quick Look. Right-click a favorite to remove its shortcut.
+
+Power and recovery
+Use Start > Power. Save your work before confirming an action. Available
+power states depend on the laptop. The automated preview intercepts requests.
+To stop automatic launch, use Studio > Restore, turn off Open Arjeet's World
+at sign-in and press Ctrl + Alt + Q. For standard Windows gestures, open
+Settings > Bluetooth & devices > Touchpad > Advanced gestures and select
+Task view for three-finger up and Show desktop for three-finger down.
+
+Settings and removal
+Settings are stored under %LOCALAPPDATA%\ArjeetsWorld in glass70.xml.
+Turn off automatic launch before moving or removing the extracted folder.
+If the taskbar stays hidden after an unexpected exit, close all instances
+and run .\ArjeetsWorld.exe --restore from PowerShell in the app folder.
+You can also change taskbar behavior in Windows Settings.
+Removing the program folder leaves your local data in place. Back up
+any notes, settings and history you want before deleting local data.
+
+Source, checks and performance
+https://github.com/arjeet18/Arjeets-World
+The repository includes build instructions, eight scene assets and tests.
+See Checks.txt for coverage and docs\PERFORMANCE.md for the measurements.
+While the desktop is running, measure its processes for about five minutes
+from PowerShell in this folder using the following read-only script.
+
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Validation\MeasureDesktop.ps1

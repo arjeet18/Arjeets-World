@@ -1,0 +1,213 @@
+Arjeet's World 7.0 / Windows 11 x64
+207 checks passed in the native preview with two disposable test windows.
+These results describe the tested machine. Real shutdown, sleep and restart
+are intercepted. The preview does not exercise sign-in, touchpad hardware
+or every third-party application. See docs/PERFORMANCE.md for timings.
+
+PASS  Screen and menu 1360 x 768
+PASS  Floating bar centered at 6 px
+PASS  Compact pill 184 x 33
+PASS  Dock bounds
+PASS  Widget clearance
+PASS  Live CPU, RAM and disk readings
+PASS  Clipboard and weather off by default
+PASS  Clipboard categories using synthetic strings
+PASS  Search calculator
+PASS  Start and search items
+PASS  Weather symbols use scalable drawings without font dependencies
+PASS  Click compact pill opens Home
+PASS  Expansion completes and clock fades out
+PASS  Expanded bar has a single surface
+PASS  Escape starts smooth return to compact bar
+PASS  Collapsed bar and focus ring restored without leftover panel
+PASS  Compact pill accepts pointer input
+PASS  Home always shows both upper controls
+PASS  App opens under the pill without revealing it
+PASS  One pixel below the edge stays hidden
+PASS  Adjacent monitor cannot reveal the primary menu
+PASS  Top edge away from center reveals both controls
+PASS  Moving down into the menu keeps it visible
+PASS  Pointer can reach the lower part of the floating bar
+PASS  Leaving hides both upper controls
+PASS  Returning below the edge leaves app controls accessible
+PASS  Cinema suppresses top-edge reveal
+PASS  Top-center entry reveals the floating bar
+PASS  Returning Home clears edge mode and restores the menu
+PASS  Dock stays visible on Home
+PASS  Opening an app over the dock hides it
+PASS  Every row above the bottom pixel stays hidden
+PASS  Other displays cannot trigger the dock
+PASS  Last pixel at the side reveals the dock
+PASS  Crossing the bottom gap keeps the dock open
+PASS  Moving up to the icons keeps the dock open
+PASS  Leaving the dock hides it
+PASS  Second-to-last pixel cannot reopen the dock
+PASS  Bottom center reopens the dock
+PASS  Returning via Home clears the previous dock reveal
+PASS  Cinema suppresses the bottom edge
+PASS  Home restores both bars after dock checks
+PASS  Hover respects opening delay
+PASS  Hover opens without click
+PASS  Moving into panel keeps it open
+PASS  Leave grace period
+PASS  Pin prevents automatic closure
+PASS  Moving off the bar collapses it
+PASS  Manual collapse waits for pointer to leave
+PASS  Dock icon magnification
+PASS  Start focus timer
+PASS  Pause timer
+PASS  Home view 656 x 248
+PASS  Music view 656 x 248
+PASS  Calendar view 656 x 248
+PASS  Shelf view 656 x 248
+PASS  Clipboard view 656 x 248
+PASS  Controls view 656 x 248
+PASS  Floating controls has named keyboard buttons with matching icons
+PASS  Floating controls uses sharp cached vector artwork
+PASS  Floating controls button labels fit without truncation
+PASS  Floating controls slider tracks and thumbs bound
+PASS  Floating controls volume readout follows preview slider
+PASS  Apps view 656 x 248
+PASS  Activity view 656 x 248
+PASS  Shelf stores one unique path
+PASS  Shelf leaves source file intact
+PASS  Collapse after repeated tab changes
+PASS  Floating shortcut opens Control Centre
+PASS  Control Centre has named keyboard buttons with matching icons
+PASS  Control Centre uses sharp cached vector artwork
+PASS  Control Centre button labels fit without truncation
+PASS  Control Centre slider tracks and thumbs bound
+PASS  Control Centre volume readout follows preview slider
+PASS  Control Centre fits screen without scrolling
+PASS  Control Centre close works
+PASS  Control Centre in light theme
+PASS  Control Centre has named keyboard buttons with matching icons
+PASS  Control Centre uses sharp cached vector artwork
+PASS  Control Centre button labels fit without truncation
+PASS  Control Centre slider tracks and thumbs bound
+PASS  Control Centre volume readout follows preview slider
+PASS  Unsupported monitor has a labelled brightness settings shortcut instead of an inactive slider
+PASS  Two fixture windows identified and captured individually
+PASS  Living Time captures both test windows with the foreground one first
+PASS  Only a temporary test window was moved for the restore check
+PASS  Resume restored both disposable windows and verified screen coordinates
+PASS  Excluded app is never captured
+PASS  Modes screen fits the desktop
+PASS  Space selection opens
+PASS  Saved layout clamps into resized work area
+PASS  Single app match after restart
+PASS  Skip ambiguous windows
+PASS  Match exact selected window
+PASS  Layout serialization and restore
+PASS  Study timer and hidden widgets
+PASS  Study restores widgets on timer completion
+PASS  Focus enters quiet layout
+PASS  Focus pause restores layout
+PASS  Cinema hides bars
+PASS  Exit Cinema restores bars
+PASS  Privacy hides art and widgets
+PASS  Privacy covers Home
+PASS  Privacy covers Music
+PASS  Privacy covers Calendar
+PASS  Privacy covers Shelf
+PASS  Privacy covers Clipboard
+PASS  Privacy covers Activity
+PASS  Privacy redacts alert
+PASS  Leave Privacy restores art
+PASS  Local calendar handles folded lines and cancellation
+PASS  Daylight changes with local time
+PASS  Control size, order, hide and duplicate protection
+PASS  Reset Control Centre layout
+PASS  Ready file card
+PASS  Download card offers Shelf
+PASS  Caught item opens Quick Look
+PASS  Download card expires
+PASS  Group duplicate alerts
+PASS  Quick Look folder
+PASS  Glass Files opens first folder
+PASS  New folder tab
+PASS  Glass Files releases tabs
+PASS  Theme collections and switches
+PASS  Control Centre editor
+PASS  Unchanged tab reuses content
+PASS  Animation reverses from current width
+PASS  100 open-close cycles across eight tabs, no missed opens or extra panels
+PASS  Power menu opens with no pending operation
+PASS  Lock cancellation
+PASS  Lock dispatch intercepted in preview
+PASS  Sleep cancellation
+PASS  Sleep dispatch intercepted in preview
+PASS  Hibernate cancellation
+PASS  Hibernate dispatch intercepted in preview
+PASS  Sign out cancellation
+PASS  Sign out dispatch intercepted in preview
+PASS  Restart cancellation
+PASS  Restart dispatch intercepted in preview
+PASS  Shut down cancellation
+PASS  Shut down dispatch intercepted in preview
+PASS  Distinguish Windows desktop surfaces from applications
+PASS  Quarter window layout in reserved workspace
+PASS  Recognize active partial download
+PASS  Stopwatch counts and pauses
+PASS  Liquid Glass clock and day
+PASS  Editorial clock and day
+PASS  Minimal clock and day
+PASS  Depth clock and day
+PASS  Retro Digital clock and day
+PASS  Aurora clock and day
+PASS  Midnight Ocean renderer
+PASS  Aurora renderer
+PASS  Rainy Window renderer
+PASS  Japanese Zen renderer
+PASS  Liquid Titanium renderer
+PASS  Cosmic renderer
+PASS  Sunset Valley renderer
+PASS  Monochrome renderer
+PASS  Quick Look local image
+PASS  Window overview opens
+PASS  Launchpad opens
+PASS  Cursor Bold
+PASS  Cursor Slim
+PASS  Cursor Soft
+PASS  Cursor Default
+PASS  Studio navigation and close
+PASS  Clean desktop
+PASS  Restore widgets
+PASS  Every detected running window grouped once (4)
+PASS  All detected dock groups resolved original icons on this machine
+PASS  Living Time enabled with optional links off
+PASS  Duplicate layout is skipped
+PASS  Rapid changes are combined
+PASS  History stays bounded to 96 moments
+PASS  Windows account protection round trip
+PASS  History is not plaintext
+PASS  Corrupt protected data rejected
+PASS  Seven-day expiry
+PASS  Clear removes the history file
+PASS  Only supported HTTPS addresses accepted
+PASS  Reject nonlocal and invalid paths
+PASS  Reject arbitrary program and script targets
+PASS  Sensitive window filters
+PASS  Six different local-time lighting phases
+PASS  Within-minute lighting updates reuse the same frozen brush
+PASS  No placeholder restore on first use
+PASS  Full day of lighting available with no history
+PASS  Cancel restores clock and widgets
+PASS  Read a sample address via a Windows accessibility toolbar
+PASS  File Explorer window collection available
+PASS  Welcome back link appears below the clock
+PASS  Welcome retains the previous workspace while other apps start
+PASS  Preview opens latest moment with three windows
+PASS  Resume control clears both bars
+PASS  Previous moment selection
+PASS  Next moment selection
+PASS  Scrubbing neither launches nor overwrites
+PASS  Privacy closes and hides Living Time
+PASS  Pause hides captured history
+PASS  Opting out deletes saved web links
+PASS  Opting out deletes saved paths
+PASS  Excluding an app also removes its old entries
+PASS  Preview never launches absent programs
+PASS  Clear all moments
+PASS  Living Time preferences and privacy switches open
+PASS  Switch off Living Time and retain the original clock
