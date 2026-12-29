@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/35ba8add-0ecb-40ec-bd60-b55ef5db87b1
+
 # Arjeet’s World 7.0 · Living Time
 
 A glass desktop for **Windows 11 x64** built in C# and WPF. Drag the clock back to a workspace you remember, preview its windows and press **Resume** to put them back in place.
